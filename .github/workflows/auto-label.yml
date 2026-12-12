@@ -1,0 +1,9 @@
+name: Auto Label
+on:
+  pull_request:
+    types: [opened]
+jobs:
+  label:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo "Labeling PR..."
