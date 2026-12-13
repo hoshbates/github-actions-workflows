@@ -1,0 +1,17 @@
+**Commit:** `docs: add modules documentation`
+
+---
+
+### 78. github-actions-workflows
+**ফাইল:** `.github/workflows/codeql.yml`
+```yaml
+name: CodeQL
+on:
+  push:
+    branches: [main]
+jobs:
+  analyze:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: echo "Running CodeQL analysis..."
